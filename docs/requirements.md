@@ -1,7 +1,7 @@
 # Requirements
 
 ## 1. Business Problem
-A fictional B2B software company, [Company Name], handles leads manually.
+A fictional B2B software company, [eg ABC], handles leads manually.
 Reps decide for themselves which leads matter, follow-ups get forgotten,
 discount approvals happen over email, and nobody is told when a deal closes.
 
